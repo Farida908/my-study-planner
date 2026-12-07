@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="My Study Planner : devoirs, échéances et progrès.">
+  <title>My Study Planner — Organise tes études</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#accueil"><span class="brand-mark">✦</span> My Study Planner</a>
+      <span class="top-pill">Mon espace d'études</span>
+    </header>
+
+    <section class="hero" id="accueil">
+      <div>
+        <p class="eyebrow">TABLEAU DE BORD PERSONNEL</p>
+        <h1>Organise tes cours.<br><span>Avance à ton rythme.</span></h1>
+        <p class="intro">Un endroit simple pour gérer les devoirs, suivre les évaluations et voir tes progrès.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true"><span>✓</span><span>✎</span><span>★</span></div>
+    </section>
+
+    <section class="stats" aria-label="Statistiques des tâches">
+      <article class="stat"><span>Total des tâches</span><strong id="totalCount">0</strong><small>Dans ton planning</small></article>
+      <article class="stat"><span>Terminées</span><strong id="doneCount">0</strong><small>Bravo pour tes progrès</small></article>
+      <article class="stat"><span>À faire</span><strong id="openCount">0</strong><small>Encore à réaliser</small></article>
+      <article class="stat"><span>Progression</span><strong id="progressCount">0%</strong><div class="progress-track"><div id="progressBar"></div></div></article>
+    </section>
+
+    <section class="content-grid">
+      <div class="panel add-panel">
+        <div class="section-heading"><div><p class="eyebrow">PLANIFIER</p><h2>Nouvelle tâche</h2></div><span class="section-symbol">＋</span></div>
+        <form id="taskForm">
+          <label for="taskTitle">Devoir ou révision</label>
+          <input id="taskTitle" name="title" type="text" maxlength="100" placeholder="Ex. Réviser les proportions" required>
+          <div class="two-fields">
+            <div><label for="subject">Matière</label><select id="subject"><option>Maths</option><option>Français</option><option>Anglais</option><option>Biologie</option><option>Histoire</option><option>Informatique</option><option>Autre</option></select></div>
+            <div><label for="dueDate">Date limite</label><input id="dueDate" type="date"></div>
+          </div>
+          <label for="priority">Priorité</label>
+          <select id="priority"><option value="normal">Normale</option><option value="high">Haute</option><option value="low">Basse</option></select>
+          <button class="primary" type="submit">+ Ajouter la tâche</button>
+        </form>
+        <p class="helper">Les tâches sont enregistrées dans ce navigateur.</p>
+      </div>
+
+      <div class="panel tasks-panel">
+        <div class="section-heading"><div><p class="eyebrow">MON AGENDA</p><h2>Mes tâches</h2></div><button id="clearButton" class="text-button" type="button">Tout effacer</button></div>
+        <div class="filter-row" aria-label="Filtres des tâches">
+          <button class="filter active" data-filter="all" aria-pressed="true">Toutes</button>
+          <button class="filter" data-filter="open" aria-pressed="false">À faire</button>
+          <button class="filter" data-filter="done" aria-pressed="false">Terminées</button>
+        </div>
+        <div id="taskList" class="task-list" aria-live="polite"></div>
+        <p id="emptyMessage" class="empty" hidden>Aucune tâche dans cette catégorie. ✨</p>
+      </div>
+    </section>
+    <footer>Projet personnel · HTML / CSS / JavaScript · Portfolio CFC</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
