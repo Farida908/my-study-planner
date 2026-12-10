@@ -28,4 +28,4 @@ Ce projet m'a permis de mettre en pratique les bases du développement web et de
 ## Auteur
 Farida Khuseinova
 
-Projet personnel réalisé dans le cadre de mon apprentissage de la programmation.
+
