@@ -24,7 +24,12 @@ Ce projet m'a permis de mettre en pratique les bases du développement web et de
 🌐 [Tester My Study Planner](https://TON-PSEUDO.github.io/my-study-planner/)
 
 ## Captures d'écran
-[Ajouter des captures du site]
+
+### Page principale
+![Page principale](planner-accueil.png)
+
+### Gestion des tâches
+![Gestion des tâches](planner-taches.png)
 
 ## Auteur
 Farida Khuseinova
