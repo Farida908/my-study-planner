@@ -20,8 +20,7 @@ Application web personnelle développée pour organiser les devoirs et suivre le
 Ce projet m'a permis de mettre en pratique les bases du développement web et de la programmation JavaScript.
 
 ## Démonstration
-[Lien vers l'application à ajouter]
-
+C:/Users/User/Desktop/portfolio_cfc_projects/02_My_Study_Planner/index.html
 ## Captures d'écran
 [Ajouter des captures du site]
 
