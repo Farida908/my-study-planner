@@ -28,9 +28,6 @@ Ce projet m'a permis de mettre en pratique les bases du développement web et de
 ### Page principale
 ![Page principale](planner-accueil.png)
 
-### Gestion des tâches
-![Gestion des tâches](planner-taches.png)
-
 ## Auteur
 Farida Khuseinova
 
